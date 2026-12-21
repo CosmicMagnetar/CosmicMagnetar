@@ -138,17 +138,17 @@
 <rect x="674" y="56" width="260" height="6" fill="#0a3a1a" rx="2"/>
 <rect x="674" y="56" width="214" height="6" fill="url(#gGold)" rx="2"/>
 <line x1="670" y1="72" x2="940" y2="72" stroke="#1c3820" stroke-width="1"/>
-<text x="674" y="86" fill="#3d6b4a" font-size="9" font-family="monospace">Stars: <tspan fill="#ffcc44">6</tspan>   Repos: <tspan fill="#ffffff">58</tspan>   Followers: <tspan fill="#ffffff">11</tspan></text>
+<text x="674" y="86" fill="#3d6b4a" font-size="9" font-family="monospace">Stars: <tspan fill="#ffcc44">6</tspan>   Repos: <tspan fill="#ffffff">59</tspan>   Followers: <tspan fill="#ffffff">11</tspan></text>
 <line x1="670" y1="106" x2="940" y2="106" stroke="#1c3820" stroke-width="1"/>
 <text x="674" y="120" fill="#00ff88" font-size="10" font-weight="700" font-family="monospace">Languages</text>
 <text x="674" y="145" fill="#c0f0cc" font-size="9" font-family="monospace">TypeScript</text>
-<text x="938" y="145" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">43%</text>
+<text x="938" y="145" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">42%</text>
 <rect x="674" y="149" width="258" height="5" fill="#0a3a1a" rx="2"/>
-<rect x="674" y="149" width="109" height="5" fill="url(#gGreen)" rx="2"/>
+<rect x="674" y="149" width="108" height="5" fill="url(#gGreen)" rx="2"/>
 <text x="674" y="171" fill="#c0f0cc" font-size="9" font-family="monospace">JavaScript</text>
 <text x="938" y="171" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">26%</text>
 <rect x="674" y="175" width="258" height="5" fill="#0a3a1a" rx="2"/>
-<rect x="674" y="175" width="66" height="5" fill="url(#gBlue)" rx="2"/>
+<rect x="674" y="175" width="67" height="5" fill="url(#gBlue)" rx="2"/>
 <text x="674" y="197" fill="#c0f0cc" font-size="9" font-family="monospace">Python</text>
 <text x="938" y="197" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">18%</text>
 <rect x="674" y="201" width="258" height="5" fill="#0a3a1a" rx="2"/>
@@ -167,23 +167,23 @@
 <rect x="674" y="279" width="5" height="5" fill="url(#gGreen)" rx="2"/>
 <line x1="670" y1="292" x2="940" y2="292" stroke="#1c3820" stroke-width="1"/>
 <text x="674" y="306" fill="#00ff88" font-size="10" font-weight="700" font-family="monospace">Recent Projects</text>
-<text x="674" y="322" fill="#c0f0cc" font-size="9" font-family="monospace">CosmicMagnetar</text>
-<text x="938" y="322" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">Python  *0</text>
+<text x="674" y="322" fill="#c0f0cc" font-size="9" font-family="monospace">openTriage</text>
+<text x="938" y="322" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">JavaScript  *4</text>
 <line x1="674" y1="325" x2="940" y2="325" stroke="#1c3820" stroke-width="1"/>
 <text x="674" y="342" fill="#c0f0cc" font-size="9" font-family="monospace">Noctis</text>
 <text x="938" y="342" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">TypeScript  *0</text>
 <line x1="674" y1="345" x2="940" y2="345" stroke="#1c3820" stroke-width="1"/>
-<text x="674" y="362" fill="#c0f0cc" font-size="9" font-family="monospace">warmroute-winter-hack</text>
+<text x="674" y="362" fill="#c0f0cc" font-size="9" font-family="monospace">winter-repair</text>
 <text x="938" y="362" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">JavaScript  *0</text>
 <line x1="674" y1="365" x2="940" y2="365" stroke="#1c3820" stroke-width="1"/>
-<text x="674" y="382" fill="#c0f0cc" font-size="9" font-family="monospace">game_check</text>
-<text x="938" y="382" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">C#  *0</text>
+<text x="674" y="382" fill="#c0f0cc" font-size="9" font-family="monospace">warmroute-winter-hack</text>
+<text x="938" y="382" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">JavaScript  *0</text>
 <line x1="674" y1="385" x2="940" y2="385" stroke="#1c3820" stroke-width="1"/>
-<text x="674" y="402" fill="#c0f0cc" font-size="9" font-family="monospace">career-compass</text>
-<text x="938" y="402" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">HTML  *0</text>
+<text x="674" y="402" fill="#c0f0cc" font-size="9" font-family="monospace">CosmicMagnetar</text>
+<text x="938" y="402" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">Python  *0</text>
 <line x1="674" y1="405" x2="940" y2="405" stroke="#1c3820" stroke-width="1"/>
-<text x="674" y="422" fill="#c0f0cc" font-size="9" font-family="monospace">rootnote</text>
-<text x="938" y="422" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">Python  *0</text>
+<text x="674" y="422" fill="#c0f0cc" font-size="9" font-family="monospace">game_check</text>
+<text x="938" y="422" fill="#3d6b4a" font-size="8" text-anchor="end" font-family="monospace">C#  *0</text>
 <line x1="674" y1="425" x2="940" y2="425" stroke="#1c3820" stroke-width="1"/>
 <line x1="670" y1="544" x2="940" y2="544" stroke="#1c3820" stroke-width="1"/>
 <text x="674" y="557" fill="#3d6b4a" font-size="8" font-family="monospace" letter-spacing="0.5">Newton School of Technology  ·  B.Tech AI  ·  2024-2028</text>
